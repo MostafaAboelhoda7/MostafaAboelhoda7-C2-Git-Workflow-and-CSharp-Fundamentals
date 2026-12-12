@@ -68,7 +68,6 @@ if (isValid)
     }
     decimal originalCommission = netSales * commissionRatePercent / 100;
 
-
     // Rule 4: return rate (0% when gross sales is 0)
     decimal returnRate = 0;
     if (grossSales > 0)
