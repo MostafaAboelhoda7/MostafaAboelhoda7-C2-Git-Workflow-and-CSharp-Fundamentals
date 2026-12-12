@@ -67,6 +67,17 @@ if (isValid)
         commissionRatePercent = 0;
     }
     decimal originalCommission = netSales * commissionRatePercent / 100;
+}
+
+
+
+// ========== REPORT ==========
+Console.WriteLine("==================================================");
+Console.WriteLine("        SALES REPORT");
+Console.WriteLine("==================================================");
+Console.WriteLine($"Employee Name          : {employeeName}");
+Console.WriteLine($"Basic Salary           : {basicSalary:N2} EGP");
+Console.WriteLine("--------------------------------------------------");
 
     // Rule 4: return rate (0% when gross sales is 0)
     decimal returnRate = 0;
