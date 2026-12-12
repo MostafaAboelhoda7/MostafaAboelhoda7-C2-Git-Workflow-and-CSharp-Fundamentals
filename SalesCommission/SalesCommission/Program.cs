@@ -67,4 +67,20 @@ if (isValid)
         commissionRatePercent = 0;
     }
     decimal originalCommission = netSales * commissionRatePercent / 100;
+
+    // Rule 4: return rate (0% when gross sales is 0)
+    decimal returnRate = 0;
+    if (grossSales > 0)
+    {
+        returnRate = returnedProducts / grossSales * 100;
+    }
+
+    // Rule 5: return penalty (only above 10%)
+    decimal commissionDeduction = 0;
+    if (returnRate > 10)
+    {
+        commissionDeduction = originalCommission * 50 / 100;
+    }
+    decimal finalCommission = originalCommission - commissionDeduction;
+
 }
