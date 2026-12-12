@@ -47,4 +47,24 @@ if (isValid)
 
     // Rule 2: target achievement (always net sales, never gross)
     decimal targetAchievement = netSales / monthlyTarget * 100;
+
+    // Rule 3: commission rate and original commission
+    decimal commissionRatePercent;
+    if (targetAchievement >= 150)
+    {
+        commissionRatePercent = 8;
+    }
+    else if (targetAchievement >= 100)
+    {
+        commissionRatePercent = 5;
+    }
+    else if (targetAchievement >= 50)
+    {
+        commissionRatePercent = 2;
+    }
+    else
+    {
+        commissionRatePercent = 0;
+    }
+    decimal originalCommission = netSales * commissionRatePercent / 100;
 }
