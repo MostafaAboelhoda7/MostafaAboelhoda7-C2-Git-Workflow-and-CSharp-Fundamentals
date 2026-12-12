@@ -35,3 +35,16 @@ else if (monthlyTarget <= 0)
     isValid = false;
     errorMessage = "Error: Monthly target must be greater than zero.";
 }
+
+
+
+if (isValid)
+{
+    // ========== CALCULATIONS ==========
+
+    // Rule 1: net sales
+    decimal netSales = grossSales - returnedProducts;
+
+    // Rule 2: target achievement (always net sales, never gross)
+    decimal targetAchievement = netSales / monthlyTarget * 100;
+}
